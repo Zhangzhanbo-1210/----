@@ -1,0 +1,88 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}    % 字体设置包
+\usepackage{xeCJK}       % 中文处理包
+\usepackage{graphicx}    % 插入图片
+\usepackage{amsmath}     % 数学公式
+\usepackage{amssymb}     % 数学符号
+\usepackage{geometry}    % 页面布局
+\usepackage{titlesec}    % 标题格式
+\usepackage{enumitem}    % 列表设置
+\usepackage{lipsum}      % 生成示例文本
+
+% 页面设置
+\geometry{margin=1.5in}  % 页边距
+
+% 字体设置
+\setmainfont{Times New Roman}          % 英文主字体
+\setCJKmainfont[BoldFont=SimHei, ItalicFont=KaiTi]{SimSun}  % 中文主字体
+\setCJKsansfont{SimHei}                % 中文无衬线字体
+\setCJKmonofont{SimSun}                % 中文等宽字体
+
+% 标题格式设置
+\titleformat{\section}{\centering\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{1em}{}
+
+% 标题信息
+\title{XeLaTeX 中文示例文档}
+\author{作者名称}
+\date{\today}  % 使用当前日期
+
+\begin{document}
+
+\maketitle  % 生成标题
+
+\begin{abstract}
+这是一个 XeLaTeX 示例文档，展示了如何在 LaTeX 中支持中文排版，包含了文本、公式、列表、图片等常见元素。XeLaTeX 是一种非常适合处理多语言文档的 TeX 引擎。
+\end{abstract}
+
+\section{引言}
+
+XeLaTeX 是一种排版引擎，特别适合处理包含 Unicode 字符的文档，对于中文、日文、韩文等非拉丁文字的支持尤为出色。与传统的 pdfLaTeX 相比，XeLaTeX 可以直接使用系统中安装的字体，无需复杂的配置。
+
+\subsection{为什么选择 XeLaTeX}
+
+XeLaTeX 具有以下优势：
+\begin{itemize}[label=\textbullet]
+    \item 原生支持 Unicode 编码
+    \item 可以直接使用系统安装的字体
+    \item 对中文等非拉丁文字的处理更加简便
+    \item 与大多数 LaTeX 宏包兼容
+\end{itemize}
+
+\section{正文内容}
+
+这是一段示例文本，展示中文排版效果：\lipsum[1]
+
+\subsection{数学公式示例}
+
+XeLaTeX 对数学公式的支持与其他 LaTeX 引擎一样强大：
+
+行内公式示例：$E=mc^2$ 是爱因斯坦的著名公式，其中 $E$ 表示能量，$m$ 表示质量，$c$ 表示光速。
+
+独立公式示例：
+\[
+\int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
+\]
+
+另一个复杂公式：
+\[
+\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
+\]
+
+\subsection{列表示例}
+
+有序列表：
+\begin{enumerate}[label=\arabic*.]
+    \item 第一步：安装 TeX 发行版（如 TeX Live 或 MiKTeX）
+    \item 第二步：配置编辑器，选择 XeLaTeX 作为编译引擎
+    \item 第三步：编写包含中文支持的 LaTeX 文档
+    \item 第四步：使用 XeLaTeX 编译文档
+\end{enumerate}
+
+
+
+\section{结论}
+
+XeLaTeX 为中文排版提供了便捷而强大的解决方案。通过适当的配置，可以轻松实现专业级别的中文文档排版。本文档展示了 XeLaTeX 的基本用法，包括文本排版、数学公式、列表和图片插入等功能。
+
+\end{document}
